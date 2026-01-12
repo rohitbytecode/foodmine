@@ -12,7 +12,7 @@ export const LatLngSchema = new Schema<LatLng>(
         lat: {type: String, required: true},
         lng: {type: String, required: true}
     }
-);
+) as any;
 
 export interface OrderItem {
     food: Food;
@@ -26,7 +26,7 @@ export const OrderItemSchema = new Schema<OrderItem>(
         price: {type: Number, required: true},
         quantity: {type: Number, required: true}
     }
-)
+) as any
 
 export interface Order {
     id: number;
@@ -42,8 +42,8 @@ export interface Order {
     updatedAt: Date
 }
 
-export const OrderSchema = new Schema<Order>(
-    {        
+export const OrderSchema = new Schema(
+    {
         name: {type: String, required: true},
         address: {type: String, required: true},
         addressLatLng: {type: LatLngSchema, required: true},
@@ -62,6 +62,6 @@ export const OrderSchema = new Schema<Order>(
         },
         timestamps: true
     }
-)
+) as any
 
 export const OrderModel = model<Order>('order', OrderSchema);

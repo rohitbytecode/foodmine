@@ -8,8 +8,8 @@ describe('FoodsAdminPageComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [FoodsAdminPageComponent]
-    })
+    imports: [FoodsAdminPageComponent]
+})
     .compileComponents();
     
     fixture = TestBed.createComponent(FoodsAdminPageComponent);

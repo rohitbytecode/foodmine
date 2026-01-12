@@ -8,8 +8,8 @@ describe('InputContainerComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [InputContainerComponent]
-    });
+    imports: [InputContainerComponent]
+});
     fixture = TestBed.createComponent(InputContainerComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

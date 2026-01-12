@@ -8,8 +8,8 @@ describe('OrderItemsListComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [OrderItemsListComponent]
-    });
+    imports: [OrderItemsListComponent]
+});
     fixture = TestBed.createComponent(OrderItemsListComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

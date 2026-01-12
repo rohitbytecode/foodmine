@@ -32,7 +32,7 @@ export class LoadingInterceptor implements HttpInterceptor {
     // Continue handling the HTTP request and response
     return next.handle(request).pipe(
       tap({
-        next: (event) => {
+        next: (event: HttpEvent<unknown>) => {
           // Handle loading indicator when a response is received
           if (event.type === HttpEventType.Response) {
             this.handleHideLoading();

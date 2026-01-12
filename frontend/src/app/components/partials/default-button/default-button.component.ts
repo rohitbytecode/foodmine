@@ -1,9 +1,11 @@
 import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'default-button',
   templateUrl: './default-button.component.html',
   styleUrls: ['./default-button.component.css'],
+  imports: [CommonModule]
 })
 export class DefaultButtonComponent {
   @Input()
@@ -11,7 +13,7 @@ export class DefaultButtonComponent {
 
   @Input()
   text: string = 'Submit';
-  
+
   @Input()
   bgColor: string = '#e72929';
 

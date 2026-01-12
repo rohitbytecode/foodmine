@@ -8,8 +8,8 @@ describe('TagsComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [TagsComponent]
-    });
+    imports: [TagsComponent]
+});
     fixture = TestBed.createComponent(TagsComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

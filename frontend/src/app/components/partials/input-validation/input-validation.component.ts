@@ -1,5 +1,6 @@
 import { Component, Input, OnChanges, OnInit, SimpleChanges } from '@angular/core';
 import { AbstractControl } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 
 const VALIDATORS_MESSAGES: any = {
   required: 'Should not be empty',
@@ -11,7 +12,9 @@ const VALIDATORS_MESSAGES: any = {
 @Component({
   selector: 'input-validation',
   templateUrl: './input-validation.component.html',
-  styleUrls: ['./input-validation.component.css']
+  styleUrls: ['./input-validation.component.css'],
+  standalone: true,
+  imports: [CommonModule]
 })
 export class InputValidationComponent implements OnInit, OnChanges {
 
@@ -44,7 +47,7 @@ export class InputValidationComponent implements OnInit, OnChanges {
   ngOnInit(): void {
     this.control.statusChanges.subscribe(() => {
       this.checkValidation();
-    })    
+    })
 
     this.control.valueChanges.subscribe(() => {
       this.checkValidation();

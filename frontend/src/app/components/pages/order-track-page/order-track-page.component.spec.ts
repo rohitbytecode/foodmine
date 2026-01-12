@@ -8,8 +8,8 @@ describe('OrderTrackPageComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [OrderTrackPageComponent]
-    });
+    imports: [OrderTrackPageComponent]
+});
     fixture = TestBed.createComponent(OrderTrackPageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

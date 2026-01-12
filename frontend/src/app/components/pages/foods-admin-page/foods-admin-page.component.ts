@@ -1,13 +1,19 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 import { FoodService } from 'src/app/services/food.service';
 import { Food } from 'src/app/shared/models/Food';
+import { CommonModule, CurrencyPipe } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { SearchComponent } from 'src/app/components/partials/search/search.component';
+import { NotFoundComponent } from 'src/app/components/partials/not-found/not-found.component';
 
 @Component({
   selector: 'app-foods-admin-page',
   templateUrl: './foods-admin-page.component.html',
-  styleUrl: './foods-admin-page.component.css'
+  styleUrls: ['./foods-admin-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, CurrencyPipe, RouterLink, TitleComponent, SearchComponent, NotFoundComponent]
 })
 export class FoodsAdminPageComponent {
 

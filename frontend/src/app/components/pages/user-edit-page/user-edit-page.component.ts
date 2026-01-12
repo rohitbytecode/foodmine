@@ -1,13 +1,20 @@
 import { Component } from '@angular/core';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { ActivatedRoute, Router } from '@angular/router';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
+import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 import { UserService } from 'src/app/services/user.service';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { InputContainerComponent } from 'src/app/components/partials/input-container/input-container.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-user-edit-page',
   templateUrl: './user-edit-page.component.html',
-  styleUrl: './user-edit-page.component.css'
+  styleUrls: ['./user-edit-page.component.css'],
+  standalone: true,
+  imports: [ReactiveFormsModule, RouterModule, CommonModule, TitleComponent, TextInputComponent, InputContainerComponent, DefaultButtonComponent]
 })
 export class UserEditPageComponent {
 

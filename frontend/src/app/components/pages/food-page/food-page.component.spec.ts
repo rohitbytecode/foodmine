@@ -8,8 +8,8 @@ describe('FoodPageComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [FoodPageComponent]
-    });
+    imports: [FoodPageComponent]
+});
     fixture = TestBed.createComponent(FoodPageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

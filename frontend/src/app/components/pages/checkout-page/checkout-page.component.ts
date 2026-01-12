@@ -1,16 +1,24 @@
 import { Component } from '@angular/core';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 import { CartService } from 'src/app/services/cart.service';
 import { OrderService } from 'src/app/services/order.service';
 import { UserService } from 'src/app/services/user.service';
 import { Order } from 'src/app/shared/models/Order';
+import { CommonModule, CurrencyPipe } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { OrderItemsListComponent } from 'src/app/components/partials/order-items-list/order-items-list.component';
+import { MapComponent } from 'src/app/components/partials/map/map.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
 
 @Component({
   selector: 'app-checkout-page',
   templateUrl: './checkout-page.component.html',
-  styleUrls: ['./checkout-page.component.css']
+  styleUrls: ['./checkout-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, CurrencyPipe, ReactiveFormsModule, TitleComponent, TextInputComponent, OrderItemsListComponent, MapComponent, DefaultButtonComponent]
 })
 export class CheckoutPageComponent {
 

@@ -1,13 +1,18 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 import { UserService } from 'src/app/services/user.service';
 import { User } from 'src/app/shared/models/User';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { CommonModule } from '@angular/common';
+import { SearchComponent } from 'src/app/components/partials/search/search.component';
 
 @Component({
   selector: 'app-users-page',
   templateUrl: './users-page.component.html',
-  styleUrl: './users-page.component.css',
+  styleUrls: ['./users-page.component.css'],
+  standalone: true,
+  imports: [RouterLink, CommonModule, TitleComponent, SearchComponent]
 })
 export class UsersPageComponent {
   users!: User[]; // Declare a property to hold the list of users

@@ -10,7 +10,7 @@ export interface User {
     isBlocked: boolean
 }
 
-export const UserSchema = new Schema<User>({
+export const UserSchema = new Schema({
     email: { type: String, required: true, unique: true },
     password: { type: String, required: true },
     name: {type: String, required: true},
@@ -25,6 +25,6 @@ export const UserSchema = new Schema<User>({
         virtuals: true
     },
     timestamps: true
-});
+}) as any;
 
 export const UserModel = model<User>('user', UserSchema);

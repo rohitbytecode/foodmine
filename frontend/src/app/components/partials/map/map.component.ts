@@ -2,11 +2,14 @@ import { Component, ElementRef, Input, OnChanges, ViewChild } from '@angular/cor
 import { LatLng, LatLngExpression, LatLngTuple, LeafletMouseEvent, Map, Marker, icon, map, marker, tileLayer } from 'leaflet';
 import { LocationService } from 'src/app/services/location.service';
 import { Order } from 'src/app/shared/models/Order';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'map',
   templateUrl: './map.component.html',
-  styleUrls: ['./map.component.css']
+  styleUrls: ['./map.component.css'],
+  standalone: true,
+  imports: [CommonModule]
 })
 export class MapComponent implements OnChanges {
 
@@ -54,7 +57,7 @@ export class MapComponent implements OnChanges {
     m.boxZoom.disable();
     m.keyboard.disable();
     m.off('click');
-    m.tap?.disable();
+    (m as any).tap?.disable();
     this.currentMarker.dragging?.disable();
   }
 

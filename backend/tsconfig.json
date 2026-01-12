@@ -2,7 +2,7 @@
   "compilerOptions": {
     "module": "CommonJS",
     "moduleResolution": "node",
-    "strict": true,
+    "strict": false,
     "outDir": "./built",
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,

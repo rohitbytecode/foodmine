@@ -1,14 +1,21 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FoodService } from 'src/app/services/food.service';
 import { UploadService } from 'src/app/services/upload.service';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { ToastrService } from 'ngx-toastr';
+import { CommonModule } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { InputContainerComponent } from 'src/app/components/partials/input-container/input-container.component';
 
 @Component({
   selector: 'app-food-edit-page',
   templateUrl: './food-edit-page.component.html',
-  styleUrl: './food-edit-page.component.css'
+  styleUrls: ['./food-edit-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, ReactiveFormsModule, RouterLink, TitleComponent, DefaultButtonComponent, TextInputComponent, InputContainerComponent]
 })
 export class FoodEditPageComponent {
 

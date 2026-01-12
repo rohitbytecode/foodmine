@@ -8,8 +8,8 @@ describe('InputValidationComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [InputValidationComponent]
-    });
+    imports: [InputValidationComponent]
+});
     fixture = TestBed.createComponent(InputValidationComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

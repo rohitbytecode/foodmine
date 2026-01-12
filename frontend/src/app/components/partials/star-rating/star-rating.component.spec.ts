@@ -8,8 +8,8 @@ describe('StarRatingComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [StarRatingComponent]
-    });
+    imports: [StarRatingComponent]
+});
     fixture = TestBed.createComponent(StarRatingComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

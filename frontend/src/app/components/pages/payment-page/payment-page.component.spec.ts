@@ -8,8 +8,8 @@ describe('PaymentPageComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [PaymentPageComponent]
-    });
+    imports: [PaymentPageComponent]
+});
     fixture = TestBed.createComponent(PaymentPageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

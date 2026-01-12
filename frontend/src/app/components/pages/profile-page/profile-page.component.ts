@@ -1,13 +1,20 @@
 import { Component, OnInit } from '@angular/core';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ToastrService } from 'ngx-toastr';
 import { UserService } from 'src/app/services/user.service';
+import { CommonModule } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
+import { ChangePasswordComponent } from 'src/app/components/partials/change-password/change-password.component';
 
 @Component({
   selector: 'app-profile-page',
   templateUrl: './profile-page.component.html',
-  styleUrl: './profile-page.component.css'
+  styleUrls: ['./profile-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, ReactiveFormsModule, TitleComponent, TextInputComponent, DefaultButtonComponent, ChangePasswordComponent]
 })
 export class ProfilePageComponent implements OnInit {
 

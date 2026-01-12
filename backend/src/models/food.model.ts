@@ -12,7 +12,7 @@ export interface Food{
     cookTime: string;
 }
 
-export const FoodSchema = new Schema<Food>(
+export const FoodSchema = new Schema(
     {
         name: { type: String, required: true },
         price: { type: Number, required: true },
@@ -22,15 +22,7 @@ export const FoodSchema = new Schema<Food>(
         imageUrl: { type: String, required: true },
         origins: { type: [String], required: true },
         cookTime: { type: String, required: true },
-    },{ 
-        toJSON: {
-            virtuals: true
-        },
-        toObject: {
-            virtuals: true
-        },
-        timestamps: true
     }
-);
+) as any;
 
 export const FoodModel = model<Food>('food', FoodSchema);

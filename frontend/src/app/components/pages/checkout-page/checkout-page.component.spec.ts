@@ -8,8 +8,8 @@ describe('CheckoutPageComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [CheckoutPageComponent]
-    });
+    imports: [CheckoutPageComponent]
+});
     fixture = TestBed.createComponent(CheckoutPageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

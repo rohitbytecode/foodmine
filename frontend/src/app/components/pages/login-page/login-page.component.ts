@@ -1,12 +1,18 @@
 import { Component, OnInit } from '@angular/core';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { ActivatedRoute, Router } from '@angular/router';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { UserService } from 'src/app/services/user.service';
+import { CommonModule } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
 
 @Component({
   selector: 'app-login-page',
   templateUrl: './login-page.component.html',
   styleUrls: ['./login-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, ReactiveFormsModule, RouterLink, TitleComponent, TextInputComponent, DefaultButtonComponent]
 })
 export class LoginPageComponent implements OnInit {
   // Constructor with dependency injection for UserService, ActivatedRoute, and Router

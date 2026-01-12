@@ -1,13 +1,18 @@
 import { Component } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Observable } from 'rxjs';
 import { OrderService } from 'src/app/services/order.service';
 import { Order } from 'src/app/shared/models/Order';
+import { CommonModule, CurrencyPipe, DatePipe, NgClass } from '@angular/common';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { NotFoundComponent } from 'src/app/components/partials/not-found/not-found.component';
 
 @Component({
   selector: 'app-orders-page',
   templateUrl: './orders-page.component.html',
-  styleUrl: './orders-page.component.css'
+  styleUrls: ['./orders-page.component.css'],
+  standalone: true,
+  imports: [CommonModule, CurrencyPipe, DatePipe, RouterLink, NgClass, TitleComponent, NotFoundComponent]
 })
 export class OrdersPageComponent {
 

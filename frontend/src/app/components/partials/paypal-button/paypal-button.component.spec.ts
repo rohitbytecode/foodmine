@@ -8,8 +8,8 @@ describe('PaypalButtonComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [PaypalButtonComponent]
-    });
+    imports: [PaypalButtonComponent]
+});
     fixture = TestBed.createComponent(PaypalButtonComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();

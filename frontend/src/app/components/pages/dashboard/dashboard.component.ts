@@ -1,10 +1,14 @@
 import { Component } from '@angular/core';
 import { UserService } from 'src/app/services/user.service';
+import { CommonModule, NgStyle } from '@angular/common';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-dashboard',
   templateUrl: './dashboard.component.html',
-  styleUrl: './dashboard.component.css'
+  styleUrls: ['./dashboard.component.css'],
+  standalone: true,
+  imports: [CommonModule, NgStyle, RouterLink]
 })
 export class DashboardComponent {
 

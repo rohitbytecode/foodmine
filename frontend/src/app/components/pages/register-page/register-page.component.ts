@@ -1,14 +1,20 @@
 import { Component, OnInit } from '@angular/core';
-import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { ActivatedRoute, Router } from '@angular/router';
+import { FormControl, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
+import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { UserService } from 'src/app/services/user.service';
 import { IUserRegister } from 'src/app/shared/interfaces/IUserRegister';
 import { PasswordsMatchValidator } from 'src/app/shared/validators/password_match_validator';
+import { TitleComponent } from 'src/app/components/partials/title/title.component';
+import { TextInputComponent } from 'src/app/components/partials/text-input/text-input.component';
+import { DefaultButtonComponent } from 'src/app/components/partials/default-button/default-button.component';
+import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-register-page',
   templateUrl: './register-page.component.html',
-  styleUrls: ['./register-page.component.css']
+  styleUrls: ['./register-page.component.css'],
+  standalone: true,
+  imports: [ReactiveFormsModule, RouterModule, CommonModule, TitleComponent, TextInputComponent, DefaultButtonComponent]
 })
 export class RegisterPageComponent implements OnInit {
 

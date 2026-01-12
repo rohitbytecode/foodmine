@@ -8,8 +8,8 @@ describe('DefaultButtonComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [DefaultButtonComponent]
-    });
+    imports: [DefaultButtonComponent]
+});
     fixture = TestBed.createComponent(DefaultButtonComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
